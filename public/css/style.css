@@ -1,0 +1,164 @@
+body {
+  font-family: "Plus Jakarta Sans", sans-serif !important;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  color: #111827;
+  background: #f8fafc;
+}
+
+.container {
+  flex: 1;
+  /* width: min(1200px, 96vh); */
+}
+
+.page-wrapper {
+  width: min(100%, 960px);
+  margin: 1rem auto 0;
+  padding: 0 0.75rem;
+}
+
+/* FOOTER */
+
+.f-info {
+  text-align: center;
+  background-color: #fff;
+  border-top: 1px solid #e5e7eb;
+  display: flex;
+  min-height: 8rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  padding: 0.8rem 0;
+}
+
+.f-info-socials i {
+  font-size: 1.2rem;
+  margin-right: 1rem;
+}
+
+.f-info-links,
+.f-info-socials,
+.f-info-brand {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.f-info-links a {
+  text-decoration: none;
+  color: #222222;
+  margin-left: 1rem;
+}
+
+.f-info-links a:hover {
+  text-decoration: underline;
+}
+
+/* CARDS */
+
+.card-listing {
+  border: 1px solid #eceff3 !important;
+  margin-bottom: 1rem;
+  border-radius: 1rem !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card-listing:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 35px rgba(15, 23, 42, 0.08);
+}
+
+.card-img-top {
+  border-radius: 1rem 1rem 0 0;
+  width: 100%;
+  height: 18rem;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 0.35rem 0.2rem 0.55rem;
+}
+
+.listing-link {
+  text-decoration: none;
+  color: #000;
+}
+
+/* card overlay */
+
+.card-img-overlay {
+  opacity: 0;
+}
+
+.card-img-overlay:hover {
+  opacity: 0.12;
+  background-color: #fff;
+}
+
+.edit-btn,
+.add-btn {
+  background-color: #fe424d !important;
+  border: none !important;
+}
+
+/* show page */
+
+.show-img {
+  height: 36vh;
+  min-height: 240px;
+}
+
+.btns {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.show-card {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.review-card {
+  width: 100%;
+}
+
+.form-card {
+  width: min(100%, 760px);
+  margin: 1rem auto 0;
+}
+
+.auth-card {
+  width: min(100%, 560px);
+  margin: 1rem auto 0;
+}
+
+.original-listing-img {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 0.75rem;
+  object-fit: cover;
+}
+
+/* MAP */
+
+#map {
+  height: 400px;
+  width: 100%;
+  border-radius: 1rem;
+}
+
+@media (max-width: 767px) {
+  .show-img {
+    height: 35vh;
+  }
+
+  #map {
+    height: 300px;
+  }
+
+  .container {
+    width: min(1200px, 98vw);
+  }
+}

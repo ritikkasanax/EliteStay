@@ -1,0 +1,50 @@
+<nav class="custom-navbar">
+
+  <!-- LEFT -->
+  <div class="nav-left">
+    <a href="/listings" class="logo" aria-label=" EliteStay home">
+      <i class="fa-regular fa-compass"></i>
+    </a>
+    <a href="/listings" class="explore">EliteStay</a>
+  </div>
+
+  <!-- CENTER SEARCH -->
+  <form class="nav-search" id="listingSearchForm" action="/listings" method="GET">
+    <input
+     type="text"
+     placeholder="Search Destination" 
+     id="listingSearchInput"
+     name="q"
+     value="<%= typeof searchQuery !== 'undefined' ? searchQuery: '' %>"
+     aria-label="Search destination"
+     >
+    <button class="search-btn" type="submit ">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <span>Search</span>
+    </button>
+  </form>
+
+  <!-- RIGHT -->
+  <div class="nav-right" id="navMenu">
+    <div>
+      <a href="/listings/new" class="airbnb">Host on EliteStay</a>
+    </div>
+    <div class="tax-toggle ms-0 ms-md-4 ">
+      <div class="form-check-reverse form-switch">
+        <input class="form-check-input" type="checkbox" role="switch" id="flexSwitchCheckDefault">
+        <label class="form-check-label" for="flexSwitchCheckDefault"><span>Display tax</span></label>
+      </div>
+    </div>
+
+    <% if(!currUser){ %>
+      <a href="/signup"><b>Sign Up</b></a>
+      <a href="/login"><b>Log In</b></a>
+      <% } else { %>
+        <a href="/logout"><b>Log Out</b></a>
+        <% } %>
+  </div>
+
+  <!-- MOBILE TOGGLE -->
+   <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">☰</button>
+
+</nav>

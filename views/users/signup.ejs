@@ -1,0 +1,46 @@
+<%- layout("/layouts/boilerplate") %>
+
+<section class="auth-page">
+  <div class="auth-card">
+    <div class="auth-header">
+      <p class="auth-kicker">Join EliteStay</p>
+      <h1>Create your account</h1>
+      <p class="auth-subtitle">
+        Start hosting stays or plan your next adventure in minutes.
+      </p>
+    </div>
+
+    <form action="/signup" method="POST" class="needs-validation" novalidate>
+      <div class="mb-3">
+        <label for="username" class="form-label">username</label>
+        <input name="username" type="text" class="form-control" required />
+        <div class="invalid-feedback">Please Enter a Valid Username.</div>
+      </div>
+
+      <div class="mb-3">
+        <label for="email" class="form-label">email</label>
+        <input name="email" type="email" class="form-control" required />
+        <div class="invalid-feedback">Please Enter a Valid Email.</div>
+      </div>
+
+      <div class="mb-4">
+        <label for="password" class="form-label">password</label>
+        <input
+          name="password"
+          id="password"
+          type="password"
+          autocomplete="new-password"
+          class="form-control"
+          required
+        />
+        <div class="invalid-feedback">Please Enter a Valid Password.</div>
+      </div>
+
+      <button type="submit" class="btn auth-btn">Sign up</button>
+    </form>
+    <p class="auth-switch mb-0">
+      Already have an account?
+      <a href="/login">Login</a>
+    </p>
+  </div>
+</section>
